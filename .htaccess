@@ -41,6 +41,11 @@ AddDefaultCharset UTF-8
 
 
     # --------------------------------------------------------
+    # 3b. Redirect legacy root city URLs to /cities/
+    # --------------------------------------------------------
+    RewriteRule ^moving-furniture-from-dammam-to-(riyadh|khobar|jubail)/?$ /cities/moving-furniture-from-dammam-to-$1/ [R=301,L]
+
+    # --------------------------------------------------------
     # 4. Internally serve /folder/ from /folder/index.html
     # --------------------------------------------------------
 
