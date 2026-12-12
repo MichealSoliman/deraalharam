@@ -20,6 +20,9 @@ AddDefaultCharset UTF-8
     # 1. Force HTTPS
     # --------------------------------------------------------
 
+    RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+    RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
     RewriteCond %{HTTPS} !=on
     RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 
@@ -44,6 +47,18 @@ AddDefaultCharset UTF-8
     # 3b. Redirect legacy root city URLs to /cities/
     # --------------------------------------------------------
     RewriteRule ^moving-furniture-from-dammam-to-(riyadh|khobar|jubail)/?$ /cities/moving-furniture-from-dammam-to-$1/ [R=301,L]
+
+    # --------------------------------------------------------
+    # 3c. Old / mistyped URLs that Google already crawled (404 -> 301)
+    # --------------------------------------------------------
+    RewriteRule ^furniture-wrapping-in-dammam/?$ /furniture-packing-in-dammam/ [R=301,L]
+    RewriteRule ^pricing/?$ /furniture-moving-prices-in-dammam/ [R=301,L]
+    RewriteRule ^furniture-moving-in-dammam/?$ / [R=301,L]
+    RewriteRule ^bedroom-moving-in-dammam/?$ /home-furniture-moving-dammam/ [R=301,L]
+    RewriteRule ^appliances-moving-in-dammam/?$ /furniture-moving-truck-in-dammam/ [R=301,L]
+    RewriteRule ^areas/al-shatie/?$ /areas/al-shati-dammam/ [R=301,L]
+    RewriteRule ^(privacy-policy|terms)/?$ /guarantee/ [R=301,L]
+    RewriteRule ^about/(furniture-[a-z-]+|home-furniture-moving-dammam|guarantee)/?$ /$1/ [R=301,L]
 
     # --------------------------------------------------------
     # 4. Internally serve /folder/ from /folder/index.html

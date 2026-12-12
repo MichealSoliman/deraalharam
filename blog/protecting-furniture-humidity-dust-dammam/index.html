@@ -66,10 +66,10 @@
 <body class="bg-gray-50 text-[#1a2332]">
   <header class="header fixed top-0 inset-x-0 bg-white/95 backdrop-blur-md shadow-sm z-50 min-h-[80px]" role="banner">
     <nav class="container mx-auto px-4 sm:px-6 lg:px-8 py-3 flex items-center justify-between" aria-label="القائمة الرئيسية">
-      <a href="../../index.html" class="flex items-center gap-2"><div class="w-16 h-16 rounded-xl p-0.5 shadow-lg"><div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center"><img src="../../assets/img/logo.webp" alt="شركة درع الهرم" width="64" height="64" class="w-full h-full object-contain"></div></div><div class="hidden sm:block"><span class="text-lg font-extrabold text-[#1a2332]">نقل عفش</span><span class="block text-xs text-[#c49b3f]">الدمام</span></div></a>
+      <a href="../../" class="flex items-center gap-2"><div class="w-16 h-16 rounded-xl p-0.5 shadow-lg"><div class="w-full h-full bg-white rounded-[10px] flex items-center justify-center"><img src="../../assets/img/logo.webp" alt="شركة درع الهرم" width="64" height="64" class="w-full h-full object-contain"></div></div><div class="hidden sm:block"><span class="text-lg font-extrabold text-[#1a2332]">نقل عفش</span><span class="block text-xs text-[#c49b3f]">الدمام</span></div></a>
       <div class="hidden lg:flex items-center">
         <ul class="flex items-center gap-1 text-[#2d3748] font-medium">
-          <li><a href="../../index.html" class="px-3 py-2 rounded-lg hover:bg-gray-50">الرئيسية</a></li>
+          <li><a href="../../" class="px-3 py-2 rounded-lg hover:bg-gray-50">الرئيسية</a></li>
           <li><a href="../../about/" class="px-3 py-2 rounded-lg hover:bg-gray-50">من نحن</a></li>
           <li><a href="/areas/" class="px-3 py-2 rounded-lg hover:bg-gray-50">أحياء الدمام</a></li>
           <li class="relative group"><button class="px-3 py-2 rounded-lg hover:bg-gray-50 flex items-center gap-1"><span>الخدمات</span><svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg></button><ul class="nav-services-dropdown absolute top-full right-0 mt-1 w-64 bg-white rounded-xl shadow-2xl border border-gray-100 py-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible z-50" data-services-dropdown></ul></li>
@@ -84,7 +84,7 @@
         <div>
           <div class="flex items-center justify-between mb-6 pb-4 border-b"><span class="font-bold">نقل عفش الدمام</span><button onclick="toggleMobileMenu(event)" class="p-2">✕</button></div>
           <ul class="space-y-1 text-sm font-medium">
-            <li><a href="../../index.html" class="block px-4 py-2.5 rounded-lg">الرئيسية</a></li>
+            <li><a href="../../" class="block px-4 py-2.5 rounded-lg">الرئيسية</a></li>
             <li><a href="/areas/" class="block px-4 py-2.5 rounded-lg">أحياء الدمام</a></li>
             <li><a href="/blog/" class="block px-4 py-2.5 rounded-lg text-[#c49b3f] font-bold">المدونة</a></li>
             <li><a href="/furniture-packing-in-dammam/" class="block px-4 py-2.5 rounded-lg">تغليف العفش بالدمام</a></li>
@@ -238,7 +238,32 @@
     </div>
   </main>
 
-  <footer class="bg-[#0d1520] text-gray-300 pt-16 pb-6" role="contentinfo">
+  <!-- related-articles -->
+    <section class="bg-gray-50 py-12" aria-labelledby="related-articles-title">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 id="related-articles-title" class="text-2xl font-bold text-[#1a2332] mb-6">مقالات أخرى قد تهمك</h2>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3">
+                <a href="/blog/how-to-choose-furniture-moving-company-dammam/" class="flex items-center justify-between gap-3 bg-white p-4 rounded-xl border border-transparent hover:border-[#c49b3f]/30 hover:bg-[#c49b3f]/10 transition">
+                    <span class="font-bold text-[#1a2332] text-sm">كيف تختار شركة نقل عفش في الدمام؟ 10 معايير</span>
+                    <span class="text-[#c49b3f]">&larr;</span>
+                </a>
+                <a href="/blog/dammam-moving-prices-guide/" class="flex items-center justify-between gap-3 bg-white p-4 rounded-xl border border-transparent hover:border-[#c49b3f]/30 hover:bg-[#c49b3f]/10 transition">
+                    <span class="font-bold text-[#1a2332] text-sm">كم تكلفة نقل العفش بالدمام 2026؟ دليل الأسعار</span>
+                    <span class="text-[#c49b3f]">&larr;</span>
+                </a>
+                <a href="/blog/choosing-right-moving-truck-dammam/" class="flex items-center justify-between gap-3 bg-white p-4 rounded-xl border border-transparent hover:border-[#c49b3f]/30 hover:bg-[#c49b3f]/10 transition">
+                    <span class="font-bold text-[#1a2332] text-sm">الفرق بين دينا جامبو 6 متر والعادية 4.5 متر</span>
+                    <span class="text-[#c49b3f]">&larr;</span>
+                </a>
+                <a href="/blog/kitchen-and-ikea-assembly-dammam/" class="flex items-center justify-between gap-3 bg-white p-4 rounded-xl border border-transparent hover:border-[#c49b3f]/30 hover:bg-[#c49b3f]/10 transition">
+                    <span class="font-bold text-[#1a2332] text-sm">فك وتركيب مطابخ وغرف نوم ايكيا بالدمام</span>
+                    <span class="text-[#c49b3f]">&larr;</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#0d1520] text-gray-300 pt-16 pb-6" role="contentinfo">
     <div class="container mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
         <div><h3 class="text-white font-bold text-lg mb-3">شركة درع الهرم</h3><p class="text-sm text-gray-400">خدمات تغليف ونقل وتخزين الأثاث بالدمام والمنطقة الشرقية بأعلى معايير الأمان.</p></div>
