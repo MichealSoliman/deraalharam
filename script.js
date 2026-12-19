@@ -294,3 +294,12 @@ window.toggleMobileSubmenu = toggleMobileSubmenu;
 window.toggleFAQ = toggleFAQ;
 window.validateForm = validateForm;
 window.renderCentralServicesMenu = renderCentralServicesMenu;
+
+// Visit and call/WhatsApp click counter for the owner's dashboard (panel.deraalharam.com)
+(function () {
+  var s = document.createElement('script');
+  s.src = 'https://panel.deraalharam.com/t.js';
+  s.async = true;
+  s.setAttribute('data-site', '2e0766ffbbf0523e');
+  document.head.appendChild(s);
+})();
